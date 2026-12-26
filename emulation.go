@@ -14,9 +14,9 @@ func (obj *WebSock) EmulationSetUserAgentOverride(preCtx context.Context, userAg
 	params := map[string]any{
 		"userAgentMetadata": userAgentData,
 		// "userAgentMetadata": UserAgentData{
-		// 	Brands:          userAgentData.Brands,
-		// 	FullVersionList: userAgentData.FullVersionList,
-		// 	UaFullVersion:   userAgentData.UaFullVersion,
+		// 	Brands: userAgentData.Brands,
+		// 	// FullVersionList: userAgentData.FullVersionList,
+		// 	// UaFullVersion:   userAgentData.UaFullVersion,
 		// 	Platform:        userAgentData.Platform,
 		// 	PlatformVersion: userAgentData.PlatformVersion,
 		// 	Architecture:    userAgentData.Architecture,
